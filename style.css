@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 70px;
+} 
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar-brand{
+    font-size: 2rem;
+    color: black;
+    font-family: "Lobster", cursive;
+}
+.navbar-brand:hover{
+    color: black;
+}
+.nav-link{
+    margin-left: px;
+    margin-right: 10px;
+    color: black;
+    font-family: 'Rubik',sans-serif;
+    text-transform: uppercase;
+}
+.nav-link:hover{
+    color: black;
+}
+/* Navbar link hover animation */
+.nav-link {
+    margin-right: 10px;
+    color: black;
+    font-family: 'Rubik', sans-serif;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: red;
+    transform: scale(1.1);
+}
+
+.search{
+    height: 40px;
+    width: 80%;
+    border-radius: 60px;
+    outline: none;
+    margin-right: -35px;
+    border: 2px solid red;
+}
+.btn0{
+    height: 40px;
+    width: 40%;
+    outline: none;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 60px;
+    font-weight: 700;
+}
+.btn0:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.main{
+    background-image: url(images/lunchbox2imgup.png);
+    background-size: cover;
+    height: 100vh;
+    background-position: 50% 50%;
+    width: 100%;
+}
+.main h1{
+    font-size: 4rem;
+    font-weight: 700;
+}
+.btn1{
+    height: 45px;
+    width: 35%;
+    border: none;
+    outline: none;
+    background-color: red;
+    color: white;
+    border-radius: 60px;
+    font-weight: 700;
+}
+.btn1:hover{
+    background-color: rgb(214, 6, 6);
+    transition: 0.5s;
+}
+
+h1{
+    font-weight: 700;
+}
+
+.card:hover{
+    box-shadow: -2px -1px 25px -4px rgba(0,0,0,0.75);
+-webkit-box-shadow: -2px -1px 25px -4px rgba(0,0,0,0.75);
+-moz-box-shadow: -2px -1px 25px -4px rgba(0,0,0,0.75);
+transition: 0.5s;
+}
+
+.apple{
+    background:url(images/girlwithapple-min.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 400px;
+    width: 100%;
+}
+
+.apple h1{
+    font-family: "Lobster", cursive;
+}
+
+.news{
+    background-color: black;
+    color: white;
+}
+
+.btn2{
+    height: 45px;
+    width: 100px;
+    background-color: white;
+    margin-left: -10px;
+    border: 2px solid white;
+    font-weight: 600;
+}
+
+.news input{
+    height: 45px;
+    width: 55%;
+    border: 2px solid white;
+    outline: none;
+    background: black;
+    color: white;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.news::placeholder{
+    color: white;
+}
+
+.news p{
+    margin: 0;
+}
+
+.fab{
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .apple {
+        min-height: 300px;
+        background-position: center right;
+    }
+    
+    .apple h1 {
+        font-size: 1.8rem;
+    }
+}
